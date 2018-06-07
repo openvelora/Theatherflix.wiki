@@ -1,2 +1,2 @@
 [Copyright and license](https://github.com/NodeioLabs/theatherflix#copyright-and-license)
-Copyright JS Foundation and other contributors, [http://js.foundation](http://js.foundation) under the GPU/GPL. Founded and Started by Felipe Alfonso Gonzalez, [felipe@nodeio.us](mailto:felipe@nodeio.us) - CC2018-Present.
+Copyright JS Foundation and other contributors, [http://js.foundation](http://js.foundation) under the GPU/GPL. Founded and Started by Felipe Alfonso Gonzalez, [f.alfonso@res-ear.ch](mailto:f.alfonso@res-ear.ch) - CC2018-Present.
