@@ -1,6 +1,6 @@
 Well this is very easy, 
 if you want to be part of the project just joins us in the conversation on:
-[Slack](https://join.slack.com/t/nodeio-labs/shared_invite/enQtMzMwOTM3NDIzMDQwLTc0MTkyYWNkZmY5MzljNjFkZjEzZTVlNGJhOTlmMjBiZjdmOThiMmQ1YWI0ZjU2NTkzZDdkMTFhOWFmY2NiZWM)
+[Slack](https://join.slack.com/t/moodylabs/shared_invite/enQtMzMwOTM3NDIzMDQwLTc0MTkyYWNkZmY5MzljNjFkZjEzZTVlNGJhOTlmMjBiZjdmOThiMmQ1YWI0ZjU2NTkzZDdkMTFhOWFmY2NiZWM)
 
 Also, you can be part of this project as collaborator on Github! Of course! Just email me at:
 _f.alfonso@res-ear.ch_
