@@ -9,4 +9,6 @@ or to one of the members that's involved in this project intensely: _cheerantz@g
 I hope to see as more people as possible involved!
 We're all learning! we're all cool! :) if you wanna be part just don't be evil! Be good! :) 👍 
 
+You can send an email to the group: theatherflix-project@googlegroups.com 
+
 See you!
