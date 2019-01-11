@@ -8,4 +8,6 @@ If you wanna know in which stage somehow we are?... [Follow this link!](https://
 
 Any suggestion or new idea? [go here!](https://github.com/AardvarkLabs/theatherflix/issues)
 
+You can send an email to the group: theatherflix-project@googlegroups.com
+
 Cheers & enjoy! :)
